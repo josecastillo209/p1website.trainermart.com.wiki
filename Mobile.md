@@ -49,4 +49,4 @@ Product detail on a phone: image on top, then name, price, size, color, quantity
 
 `src/index.css` does not add a separate mobile stylesheet. It sets colors, the hero background, card hover, and form focus. Those rules apply at every width. Responsiveness comes from Bootstrap’s grid, the collapsing navbar, and fluid images.
 
-Hover lift on `.card` still runs on touch devices, but it does not change the layout. Nothing in React checks `window.innerWidth`. The same components render at every size; Bootstrap’s classes change how they are arranged.![alt](url)
+Hover lift on `.card` still runs on touch devices, but it does not change the layout. Nothing in React checks `window.innerWidth`. The same components render at every size; Bootstrap’s classes change how they are arranged.
