@@ -5,7 +5,7 @@ Project 1 was a client-side React SPA. Project 2 adds accounts, a session cart, 
 
 ## Live site
 
-Cloud Run URL: (add after deploy)
+https://trainermart-708419697431.us-west1.run.app
 
 ## Architecture
 
