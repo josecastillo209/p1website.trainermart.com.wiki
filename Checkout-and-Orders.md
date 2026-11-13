@@ -1,5 +1,7 @@
 # Checkout and Orders
 
+Live site: https://trainermart-708419697431.us-west1.run.app
+
 Checkout collects customer, shipping, billing, and payment details.
 The server looks up product prices in MongoDB and calculates totals.
 Client prices are not trusted. Only card type and the last four digits are stored.
@@ -29,27 +31,11 @@ Client prices are not trusted. Only card type and the last four digits are store
 
 - `server/controllers/orderController.js`
 - `server/routes/orderRoutes.js`
-- `src/views/CheckoutView.jsx`
-- `src/views/OrderConfirmationView.jsx`
-- `src/views/OrderHistoryView.jsx`
-- `src/views/OrderDetailView.jsx`
-- `src/utils/orderTotals.js`
-- `server/seedProducts.js`
-
-## Seed products
-
-```bash
-cd server
-node seedProducts.js
-
+- `client/src/views/CheckoutView.jsx`
+- `client/src/views/OrderConfirmationView.jsx`
+- `client/src/views/OrderHistoryView.jsx`
+- `client/src/views/OrderDetailView.jsx`
 
 ## Demo
 
-Checkout demo: https://drive.google.com/file/d/14v90d9GxzRNdtzgrHBpT0XiwGj0jpRSS/view?usp=sharing
-
-1. Log in
-2. Add a product with size and color
-3. Open the cart
-4. Place the order
-5. Confirmation page
-6. Order history and detail
+Checkout demo: https://drive.google.com/drive/folders/1FPX44DIRw75CxNKoRnhOAqjVDokqjjy_?usp=sharing
