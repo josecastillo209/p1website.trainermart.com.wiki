@@ -40,3 +40,9 @@ PORT=3000
 MONGODB_URI=your_atlas_connection_string
 MONGODB_DB=trainermart
 SESSION_SECRET=your_random_secret
+
+Frontend: cd client then npm run dev
+
+Backend: cd server then npm run dev
+
+
