@@ -7,13 +7,18 @@ Project 1 was a client-side React SPA. Project 2 adds accounts, a session cart, 
 
 https://trainermart-708419697431.us-west1.run.app
 
+## Folders
+
+- `client/` — React app
+- `server/` — Express API
+
 ## Architecture
 
 - Frontend: React, Vite, React Router (HashRouter), Bootstrap 5
-- Backend: Express in `server/`
+- Backend: Express
 - Database: MongoDB Atlas
 - Sessions: express-session stored in MongoDB
-- Deploy: Google Cloud Run (Dockerfile builds the Vite app; Express serves it)
+- Deploy: Google Cloud Run
 
 ## Main views
 
@@ -32,7 +37,7 @@ https://trainermart-708419697431.us-west1.run.app
 
 ## Collections
 
-- `users` — accounts, password hashes excluded from responses
+- `users` — accounts
 - `products` — catalog used for server price lookup
 - `orders` — placed orders, scoped to the logged-in user
 - `sessions` — login and cart data
