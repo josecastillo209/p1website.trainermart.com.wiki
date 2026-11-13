@@ -47,3 +47,8 @@ https://trainermart-708419697431.us-west1.run.app
 - Erick: accounts, bcrypt, sessions, profile editing
 - Matt: products and shopping cart
 - Jose: checkout, orders, Cloud Run deploy
+
+## Demos
+
+- Checkout (Jose): https://drive.google.com/file/d/14v90d9GxzRNdtzgrHBpT0XiwGj0jpRSS/view?usp=sharing
+- Shopping cart (Matt): https://drive.google.com/drive/folders/1FPX44DIRw75CxNKoRnhOAqjVDokqjjy_?usp=sharing
