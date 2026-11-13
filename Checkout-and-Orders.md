@@ -41,3 +41,15 @@ Client prices are not trusted. Only card type and the last four digits are store
 ```bash
 cd server
 node seedProducts.js
+
+
+## Demo
+
+Checkout demo: https://drive.google.com/file/d/14v90d9GxzRNdtzgrHBpT0XiwGj0jpRSS/view?usp=sharing
+
+1. Log in
+2. Add a product with size and color
+3. Open the cart
+4. Place the order
+5. Confirmation page
+6. Order history and detail
