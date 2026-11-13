@@ -40,9 +40,11 @@ PORT=3000
 MONGODB_URI=your_atlas_connection_string
 MONGODB_DB=trainermart
 SESSION_SECRET=your_random_secret
+```
 
 ## Account Creation Demo
 
-[Watch the account creation demo](https://drive.google.com/file/d/1RcNUxOAWePkQ78d3shYFunaAGgZ8YxZo/view?usp=sharing)
+[Watch the account creation demo]
+(https://drive.google.com/file/d/1RcNUxOAWePkQ78d3shYFunaAGgZ8YxZo/view?usp=sharing)
 
 The video shows the MongoDB users collection before registration, account creation through the website, and the new user document afterward.
