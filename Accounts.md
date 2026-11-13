@@ -17,7 +17,7 @@
 | Method | Endpoint | Purpose |
 |---|---|---|
 | POST | `/api/accounts` | Create an account |
-| POST | `/api/login` | Log in and start a session |
+| POST | `/api/login` | Log in |
 | GET | `/api/account` | Get the logged-in account |
 | PUT | `/api/account` | Update the logged-in account |
 | POST | `/api/logout` | Log out |
@@ -27,9 +27,9 @@
 - `server/app.js`
 - `server/controllers/accountController.js`
 - `server/routes/accountRoutes.js`
-- `src/views/CreateAccountView.jsx`
-- `src/views/AccountView.jsx`
-- `src/components/EditAccountForm.jsx`
+- `client/src/views/CreateAccountView.jsx`
+- `client/src/views/AccountView.jsx`
+- `client/src/components/EditAccountForm.jsx`
 
 ## Local setup
 
@@ -40,11 +40,3 @@ PORT=3000
 MONGODB_URI=your_atlas_connection_string
 MONGODB_DB=trainermart
 SESSION_SECRET=your_random_secret
-```
-
-## Account Creation Demo
-
-[Watch the account creation demo]
-(https://drive.google.com/file/d/1RcNUxOAWePkQ78d3shYFunaAGgZ8YxZo/view?usp=sharing)
-
-The video shows the MongoDB users collection before registration, account creation through the website, and the new user document afterward.
