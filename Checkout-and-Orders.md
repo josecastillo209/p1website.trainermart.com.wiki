@@ -38,4 +38,4 @@ Client prices are not trusted. Only card type and the last four digits are store
 
 ## Demo
 
-Checkout demo: https://drive.google.com/drive/folders/1FPX44DIRw75CxNKoRnhOAqjVDokqjjy_?usp=sharing
+Checkout demo: https://drive.google.com/file/d/14v90d9GxzRNdtzgrHBpT0XiwGj0jpRSS/view?usp=sharing
